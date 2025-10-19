@@ -4,3 +4,4 @@ Course: IT Project Management
 Assignment: Git Basics
 
 This is my updated file for Part 3
+This line is from master branch
